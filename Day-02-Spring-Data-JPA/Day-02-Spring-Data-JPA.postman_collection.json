@@ -1,0 +1,243 @@
+{
+  "info": {
+    "_postman_id": "37d58fc2-b109-4f32-b700-1498daafa438",
+    "name": "Day-02-Spring-Data-JPA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60960398",
+    "_collection_link": "https://go.postman.co/collection/60960398-37d58fc2-b109-4f32-b700-1498daafa438?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "02 - GET ALL STUDENTS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"studentName\": \"Priya\",\r\n  \"department\": \"CSE\",\r\n  \"email\": \"priya@gmail.com\",\r\n  \"marks\": 90\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "01 -  ADD STUDENT",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"studentName\": \"Priya\",\r\n  \"department\": \"CSE\",\r\n  \"email\": \"priya@gmail.com\",\r\n  \"marks\": 90\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "03-GET STUDENT BY ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"studentName\": \"Priya\",\r\n  \"department\": \"CSE\",\r\n  \"email\": \"priya@gmail.com\",\r\n  \"marks\": 90\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/students/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "students",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "04 - UPDATE STUDENT",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"studentName\": \"Priya Sharma\",\r\n  \"department\": \"CSE\",\r\n  \"email\": \"priya.sharma@gmail.com\",\r\n  \"marks\": 95\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05 - DELETE STUDENT",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"studentName\": \"Priya Sharma\",\r\n  \"department\": \"CSE\",\r\n  \"email\": \"priya.sharma@gmail.com\",\r\n  \"marks\": 95\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/students/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "students",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "06 - SEARCH BY DEPARTMENT",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"studentName\": \"Priya Sharma\",\r\n  \"department\": \"CSE\",\r\n  \"email\": \"priya.sharma@gmail.com\",\r\n  \"marks\": 95\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/students/department/CSE",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "students",
+            "department",
+            "CSE"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "07 - SEARCH BY NAME",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"studentName\": \"Priya Sharma\",\r\n  \"department\": \"CSE\",\r\n  \"email\": \"priya.sharma@gmail.com\",\r\n  \"marks\": 95\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/students/name/Priya",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "students",
+            "name",
+            "Priya"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "08 - SEARCH BY MARKS",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"studentName\": \"Priya Sharma\",\r\n  \"department\": \"CSE\",\r\n  \"email\": \"priya.sharma@gmail.com\",\r\n  \"marks\": 95\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8082/students/marks-greater-than/80",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8082",
+          "path": [
+            "students",
+            "marks-greater-than",
+            "80"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
