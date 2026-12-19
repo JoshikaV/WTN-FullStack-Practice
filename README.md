@@ -54,7 +54,10 @@ Run the application using:
 Base URL: `http://localhost:8081`
 
 ### Testing
-All five CRUD endpoints were tested successfully.
+All five CRUD endpoints were tested successfully using Postman.
+
+The exported Postman collection is included:
+Day-01-Spring-REST.postman_collection.json
 
 ### Note
-This version uses an in-memory ArrayList for storing student records. Database integration will be implemented in a subsequent exercise.
+This version uses an in-memory ArrayList. Data is lost when the application restarts. Database integration will be implemented in a later exercise.
