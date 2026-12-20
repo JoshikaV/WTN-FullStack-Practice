@@ -1,0 +1,285 @@
+{
+  "info": {
+    "_postman_id": "9574188d-9e47-4f38-a2f8-ea287887ba05",
+    "name": "Day-04-Exception-Handling",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60960398",
+    "_collection_link": "https://go.postman.co/collection/60960398-9574188d-9e47-4f38-a2f8-ea287887ba05?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "01-STUDENT-NOT-FOUND.png",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8084/students/9999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students",
+            "9999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "02-ADD-VALID-STUDENT.png",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"Arjun\",\r\n    \"department\": \"CSE\",\r\n    \"email\": \"arjun@gmail.com\",\r\n    \"marks\": 85\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "03-VALIDATION-BLANK-NAME.png",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"\",\r\n    \"department\": \"CSE\",\r\n    \"email\": \"blankname@gmail.com\",\r\n    \"marks\": 85\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "04-VALIDATION-INVALID-EMAIL.png",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"Rahul\",\r\n    \"department\": \"CSE\",\r\n    \"email\": \"rahul123\",\r\n    \"marks\": 85\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05-VALIDATION-MARKS-BELOW-ZERO.png",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"Kiran\",\r\n    \"department\": \"CSE\",\r\n    \"email\": \"kiran@gmail.com\",\r\n    \"marks\": -5\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "06-VALIDATION-MARKS-ABOVE-100.png",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"Kiran\",\r\n    \"department\": \"CSE\",\r\n    \"email\": \"kiran2@gmail.com\",\r\n    \"marks\": 105\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "07-DUPLICATE-STUDENT-EMAIL.png",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"Another Arjun\",\r\n    \"department\": \"ECE\",\r\n    \"email\": \"arjun@gmail.com\",\r\n    \"marks\": 75\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "08-UPDATE-STUDENT-NOT-FOUND.png",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"Test Student\",\r\n    \"department\": \"CSE\",\r\n    \"email\": \"teststudent@gmail.com\",\r\n    \"marks\": 80\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students/9999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students",
+            "9999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "09-DELETE-STUDENT-NOT-FOUND.png",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"Test Student\",\r\n    \"department\": \"CSE\",\r\n    \"email\": \"teststudent@gmail.com\",\r\n    \"marks\": 80\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students/9999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students",
+            "9999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "10-GET-ALL-STUDENTS.png",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"studentName\": \"Test Student\",\r\n    \"department\": \"CSE\",\r\n    \"email\": \"teststudent@gmail.com\",\r\n    \"marks\": 80\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8084/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8084",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
