@@ -1,0 +1,9 @@
+target/
+*.log
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+Student-Service/student-service/
+Student-Service/startup-error.txt
